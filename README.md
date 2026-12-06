@@ -1,10 +1,10 @@
 # Custode
 
+> **Paused.** I'm not developing or supporting this project right now, and the hosted demo is offline. The repository is
+> archived and read-only: no new issues, pull requests or discussions. I may pick it up again later.
+
 **One self-hosted app for the shared life of a household — meals, shopping, chores, calendars and
 passwords, for everyone who lives there.**
-
-**[Try the live demo](https://custode-demo.maxlworks.com)** — a shared demo household with the login
-filled in, reset every hour. Please don't enter personal data.
 
 <p align="center">
   <img src="docs/images/hero.gif" alt="Custode: plan a dinner from a recipe, put its ingredients on the shared shopping list, tick a chore and earn its points" width="720">
@@ -98,7 +98,7 @@ Custode from other devices, put it behind HTTPS ([Self-hosting](#self-hosting),
 > Radicale, ICS), notes, recipes, guides, quick-capture, letters, vault, passkeys and TOTP, tenant
 > isolation, GDPR export, the operator console, backup and restore. **Not covered:** real SMTP
 > delivery, Oura, quick-capture with an LLM, hardware authenticators (a virtual one was used),
-> operation behind a TLS-terminating proxy. Issues and pull requests are welcome.
+> operation behind a TLS-terminating proxy.
 >
 > Built with AI assistance.
 
